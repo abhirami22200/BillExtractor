@@ -1,1 +1,5 @@
-python -m pip install google-generativeai
+openai
+google-generativeai
+python-dotenv
+requests
+pandas
