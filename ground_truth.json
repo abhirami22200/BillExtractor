@@ -1,0 +1,28 @@
+{
+    "bill1.jpg":{
+        "vendor":"Vishal Punjabi Vaishno Bhojalaya",
+        "invoice_number":"1687",
+        "date":"2007-05-22",
+        "amount":"146",
+        "currency":"Rupees",
+        "gst":null
+    }
+
+    "bill2.webp":{
+        "vendor":"Maatha Agencies",
+        "invoice_number":"376",
+        "date":"2020-09-28",
+        "amount":"9222",
+        "currency":"Rupees",
+        "gst":null
+    }
+
+    "bill3.jpg":{
+        "vendor":"Sea Rock Restaurant",
+        "invoice_number":"4931",
+        "date":"2016-11-27",
+        "amount":"340",
+        "currency":"Rupees",
+        "gst":null
+    }
+}
